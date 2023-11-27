@@ -2,3 +2,7 @@
 
 ## 1. Opgave 
 Forskellen på den løsningsdiagrammet til vores diagram
+| Forskelle på vores UML-diagram og løsningsdiagrammet |                                                                                                                                                                                                                                                                                                    |
+|:----------------------------------------------------:|:--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------:|
+| Vores diagram                                        | Løsningsdiagrammet:                                                                                                                                                                                                                                                                                |
+|                                                      | - VentilationActuator<br>- BuildingManagementSystem (can get a list of buildings, and add/remove buildings, has a list of buildings)<br>- Unit<br>- CO2Sensor<br>- TemperatureSensor<br>- Building class is supposed to add/remove sensors and actuators. And has a list of sensors and actuators. |
